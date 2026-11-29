@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "@effect/platform-node": "4.0.0-beta.68",
-    "@tiptap/core": "3.23.5",
+    "@tiptap/core": "3.30.5",
     "@tiptap/extension-blockquote": "3.23.5",
     "@tiptap/extension-bold": "3.23.5",
     "@tiptap/extension-code": "3.23.5",
